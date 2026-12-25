@@ -6,7 +6,7 @@ A gallery sells art pieces and gives a loyalty card to its customers. The API ke
 
 ## How to run
 
-1. Run `database/create.sql` on a database with the name in `database/name.txt`, or `Update-Database` from Package Manager Console
+1. Create a database named `ArtGalleryDb` on `(localdb)\MSSQLLocalDB` and run `database/create.sql` then `database/seed.sql` for sample data
 2. Open `ArtGalleryApi.sln` and run it, Swagger opens in the browser
 
 The scenario and the rules are in [CASE_STUDY.md](CASE_STUDY.md).
